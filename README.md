@@ -12,6 +12,13 @@ search with a walk back through the causal chain, over a read-only MCP connectio
 Everything runs in Docker. With the default mock mode it needs no API key and no internet at
 runtime.
 
+## Demo
+
+[![BlackBox demo](https://img.youtube.com/vi/VSWTurVKXfY/maxresdefault.jpg)](https://youtu.be/VSWTurVKXfY)
+
+A two-minute walkthrough: the agent team runs, the graph grows live in Neo4j Browser, and the
+post-mortem agent answers a question about the run.
+
 ## Quick start
 
 ```bash
